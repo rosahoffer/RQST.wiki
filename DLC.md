@@ -163,6 +163,8 @@ Voor de animatie hebben wij gebruik gemaakt van keyframes:
 
 Deze code laat de animatie heen en weer bewegen, waarbij het op en neer gaat tussen -10.62rem en -21.24rem boven de oorspronkelijke positie, met een totale duur van 8 seconden, en dit patroon herhaalt zich continu.
 
+
+
 ## Integreren
 Onze website hebben we gedeployed via Vercel. Beide hebben we hier fijne ervaringen mee. Al vrij snel hebben we onze eerste domeinnaam gekocht, via Transip. Om ons gekochte domein te koppelen aan een externe webserver hebben wij de DNS-records die op Vercel staan toegevoegd aan die van Transip. Dit was vrij snel gelukt, maar al snel liepen we tegen een probleem aan. Op Windows- en Android-apparaten was onze website wel zichtbaar, maar op Apple-apparaten niet. Om dit probleem op te lossen hebben wij contact opgenomen met Transip en het probleem voorgelegd. Het bleek dat we website nergens naartoe werd gestuurd. Transip had een link meegestuurd waarin wij onze domeinnaam moesten toevoegen. Na dit gedaan te hebben was onze website ook zichtbaar op Apple-apparaten.
 
