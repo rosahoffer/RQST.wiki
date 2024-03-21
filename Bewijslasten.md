@@ -105,3 +105,7 @@ Wil je een inkijkje hebben in het gehele bestand van onze planning, klik dan [hi
 
 ## Resultaten en Impact
 Dankzij onze goede samenwerking en communicatie zijn we erin geslaagd om een indrukwekkende portfolio website te ontwikkelen. Ons werk heeft positieve reacties gekregen van medestudenten en vrienden, die enthousiast waren over het eindresultaat.
+
+_Screenshot Instagram Reacties_
+
+<img width="700" alt="Screenshot Instagram reacties" src="https://github.com/rosahoffer/RQST/assets/112861375/dc07f4cc-4062-485f-bd17-7d8132b92ea8">
