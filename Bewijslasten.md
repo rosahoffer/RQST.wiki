@@ -41,11 +41,17 @@ Onze portfolio website, te vinden op [rqst.studio](https://www.rqst.studio/), is
 ### Ontwerp en Frontend Development
 Mijn focus lag op het ontwerp van de website, waarbij ik zowel de desktop-, tablet- als mobiele versies heb ontworpen. Daarnaast heb ik verschillende secties van de website als afzonderlijke componenten vormgegeven, waaronder de navbar, 404-errorpagina en de loading states. Animaties speelden ook een belangrijke rol in het design om de website interactief en aantrekkelijk te maken.
 
-#### Impressies
+**Impressies Website Ontwerp**
+
+_Desktop Ontwerp_
 
 <img width="700" alt="Schermafbeelding 2024-03-21 om 12 40 00" src="https://github.com/rosahoffer/RQST/assets/112861375/e1c9a832-b349-42ed-a593-8813a7f7a34c">
 
+_Components Ontwerp_
+
 <img width="700" alt="Schermafbeelding 2024-03-21 om 12 39 35" src="https://github.com/rosahoffer/RQST/assets/112861375/2dde3a7c-d99f-4f5f-81e7-62b7d77c1e0b">
+
+_404, Navigatie en Loading State Ontwerp_
 
 <img width="700" alt="Schermafbeelding 2024-03-21 om 12 51 26" src="https://github.com/rosahoffer/RQST/assets/112861375/764ce22d-2a76-41e5-b0cb-bf9bf55e7d43">
 
