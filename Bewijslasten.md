@@ -108,4 +108,4 @@ Dankzij onze goede samenwerking en communicatie zijn we erin geslaagd om een ind
 
 _Screenshot Instagram Reacties_
 
-<img width="700" alt="Screenshot Instagram reacties" src="https://github.com/rosahoffer/RQST/assets/112861375/dc07f4cc-4062-485f-bd17-7d8132b92ea8">
+<img width="500" alt="Screenshot Instagram reacties" src="https://github.com/rosahoffer/RQST/assets/112861375/dc07f4cc-4062-485f-bd17-7d8132b92ea8">
