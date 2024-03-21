@@ -47,6 +47,7 @@ Mijn focus lag op het ontwerp van de website, waarbij ik zowel de desktop-, tabl
 
 <img width="700" alt="Schermafbeelding 2024-03-21 om 12 39 35" src="https://github.com/rosahoffer/RQST/assets/112861375/2dde3a7c-d99f-4f5f-81e7-62b7d77c1e0b">
 
+<img width="700" alt="Schermafbeelding 2024-03-21 om 12 51 26" src="https://github.com/rosahoffer/RQST/assets/112861375/764ce22d-2a76-41e5-b0cb-bf9bf55e7d43">
 
 ### Technische Implementatie
 Joelle heeft zich beziggehouden met de technische implementatie van het ontwerp. Samen hebben we ervoor gezorgd dat de frontend van de website naadloos aansluit op het ontwerp.
