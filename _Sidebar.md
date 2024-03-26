@@ -21,7 +21,7 @@
 
 - [Texel](./Coach-Sessies-Texel)  
 - [De StartUp Factory](./startup-factory)  
-- [Branding en Marketing](./branding-marketing)  
+- [Branding en Marketing](./Branding-en-Marketing)  
 - [Bedrijfsklaar](./bedrijfsklaar)  
 - [Sales](./sales)  
 - [Creatieve Campagnes](./creatieve-campagnes)
