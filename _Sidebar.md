@@ -12,10 +12,10 @@
 ## 🔃 DLC
 
 1. [Analyseren](./1.-Analyseren)  
-2. [Ontwerpen](./ontwerpen)  
-3. [Bouwen](./bouwen)  
-4. [Integreren](./integreren)  
-5. [Testen](./testen)
+2. [Ontwerpen](./2.-Ontwerpen)  
+3. [Bouwen](./3.-Bouwen)  
+4. [Integreren](./4.-Integreren)  
+5. [Testen](./5.-Testen)
 
 ## Minor Ondernemen
 
