@@ -195,3 +195,7 @@ Daarnaast hebben we onze eigen portfolio website, waar we onze beste werkstukken
 Wat ons bedrijf uniek maakt, is onze toewijding aan het leveren van op maat gemaakte en creatieve oplossingen die de verwachtingen van onze klanten overtreffen. We willen veel waarde hechten aan het opbouwen van relaties met onze klanten, waarbij we nauw samenwerken om hun visie te realiseren. 
 
 Bovendien blijven we altijd streven naar innovatie en verbetering, waardoor we voorop blijven lopen in een snel veranderende digitale wereld. Onze combinatie van creativiteit, toewijding en voortdurende streven naar verbetering onderscheidt ons van anderen en stelt ons in staat om onze klanten unieke en waardevolle oplossingen te bieden.
+
+### Feedback Stand-Up - Coach Rich:
+
+De dames hebben een specifieke keuze gemaakt. Klasse! Wat willen jullie dat de klant over jullie zegt? Hoe onderscheidt je je van de anderen? Wat voor functies kan een website voor hun vervullen? Een aanname van mij is dat kunstenaars willen creëren, niet plannen, enzovoort. Dus, als ze volle dagen hebben en al veel klanten, kan een planningstool van meerwaarde zijn. Als dit het geval is (gesprekken gaan jullie nog voeren, klasse), hoe ga je dat dan aanpakken met strategie en verpakken met positionering --> kanalen en middelen.
