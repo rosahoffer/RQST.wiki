@@ -19,7 +19,7 @@
 
 ## Minor Ondernemen
 
-- [Texel](./texel)  
+- [Texel](./Coach-Sessies-Texel)  
 - [De StartUp Factory](./startup-factory)  
 - [Branding en Marketing](./branding-marketing)  
 - [Bedrijfsklaar](./bedrijfsklaar)  
