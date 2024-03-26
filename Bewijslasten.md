@@ -131,7 +131,7 @@ Deze redenen hebben we gepresenteerd tijdens de coachsessies die nog moesten vol
 
 _Feedback van andere coaches:_
 
-<img width="700" alt="Schermafbeelding 2024-03-26 om 13 18 31" src="https://github.com/rosahoffer/RQST/assets/112861375/e62bcafc-97c8-4d3a-b787-ba88726e2867">
+<img width="800" alt="Schermafbeelding 2024-03-26 om 13 18 31" src="https://github.com/rosahoffer/RQST/assets/112861375/e62bcafc-97c8-4d3a-b787-ba88726e2867">
 
 # BAM Sprint
 
