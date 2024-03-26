@@ -17,7 +17,7 @@
 4. [Integreren](./4.-Integreren)  
 5. [Testen](./5.-Testen)
 
-## Minor Ondernemen
+## 💸 Minor Ondernemen
 
 - [Texel](./Coach-Sessies-Texel)  
 - [De StartUp Factory](./De-StartUp-Factory)  
