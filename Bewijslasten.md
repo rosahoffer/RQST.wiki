@@ -129,4 +129,6 @@ Onze eerste coachsessie was met Armand, gekozen vanwege zijn ervaring met webdev
 ### Feedback van Coachsessies
 Deze redenen hebben we gepresenteerd tijdens de coachsessies die nog moesten volgen. Over het algemeen werd ons idee als origineel beschouwd met veel kansen. De coaches vonden het ook een branche die goed aansluit bij onze eigen interesses. Uiteindelijk hebben we succesvol de jury overtuigd en een GO gekregen voor onze onderneming.
 
+_Feedback van andere coaches:_
+
 <img width="700" alt="Schermafbeelding 2024-03-26 om 13 18 31" src="https://github.com/rosahoffer/RQST/assets/112861375/e62bcafc-97c8-4d3a-b787-ba88726e2867">
