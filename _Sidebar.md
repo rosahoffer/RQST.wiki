@@ -11,7 +11,7 @@
 
 ## 🔃 DLC
 
-1. [Analyseren](./analyseren)  
+1. [Analyseren](./1.-Analyseren)  
 2. [Ontwerpen](./ontwerpen)  
 3. [Bouwen](./bouwen)  
 4. [Integreren](./integreren)  
