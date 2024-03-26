@@ -29,3 +29,4 @@
 ## ✨ Extra’s
 
 - [Ontwikkelingen in het Vakgebied](./ontwikkelingen-vakgebied)
+- [Projectbeschrijving - Studio RQST Portfolio Website](./Projectbeschrijving - Studio RQST Portfolio Website)
