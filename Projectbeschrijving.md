@@ -1,0 +1,79 @@
+# Projectbeschrijving: Studio RQST Portfolio Website
+
+## Inleiding
+Samen met mijn klasgenoot Joelle heb ik Studio RQST opgericht, een webbureau dat zich richt op design en technische implementatie. Ons eerste project was het ontwikkelen van onze eigen portfolio website. In dit project was ik verantwoordelijk voor het ontwerp van de website, terwijl Joelle zich bezighield met de technische aspecten en de algehele planning.
+
+## Portfolio Website
+Onze portfolio website, te vinden op [rqst.studio](https://www.rqst.studio/), is het resultaat van onze samenwerking en inzet.
+
+### Ontwerp en Frontend Development
+Mijn focus lag op het ontwerp van de website, waarbij ik zowel de desktop-, tablet- als mobiele versies heb ontworpen. Daarnaast heb ik verschillende secties van de website als afzonderlijke componenten vormgegeven, waaronder de navbar, 404-errorpagina en de loading states. Animaties speelden ook een belangrijke rol in het design om de website interactief en aantrekkelijk te maken.
+
+**Impressies Website Ontwerp**
+
+_Desktop Ontwerp_
+
+<img width="700" alt="Schermafbeelding 2024-03-21 om 12 40 00" src="https://github.com/rosahoffer/RQST/assets/112861375/e1c9a832-b349-42ed-a593-8813a7f7a34c">
+
+_Components Ontwerp_
+
+<img width="700" alt="Schermafbeelding 2024-03-21 om 12 39 35" src="https://github.com/rosahoffer/RQST/assets/112861375/2dde3a7c-d99f-4f5f-81e7-62b7d77c1e0b">
+
+_404, Navigatie en Loading State Ontwerp_
+
+<img width="700" alt="Schermafbeelding 2024-03-21 om 12 51 26" src="https://github.com/rosahoffer/RQST/assets/112861375/764ce22d-2a76-41e5-b0cb-bf9bf55e7d43">
+
+### Technische Implementatie
+Joelle heeft zich beziggehouden met de technische implementatie van het ontwerp. Samen hebben we ervoor gezorgd dat de frontend van de website naadloos aansluit op het ontwerp.
+
+### Voorbeeld van Samenwerking
+Een illustratief voorbeeld van onze samenwerking is het gebruik van sticky positionering voor de secties op de homepage. Aanvankelijk wilde ik hiervoor GSAP gebruiken, maar na enige moeilijkheden ontdekte Joelle een eenvoudigere oplossing met CSS, zonder dat er JavaScript nodig was.
+
+#### Stukje Code:
+```html
+<template>
+  <div>
+    <homePijlers/>
+    <div class="container">
+      <div class="section-one">
+        <HomeSectionOne/>
+      </div>
+      <div class="section-two">
+        <HomeSectionTwo/>
+      </div>
+      <div class="section-three">
+        <HomeSectionThree/>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style>
+.container {
+  position: relative;
+}
+
+.section-one, .section-two, .section-three {
+  position: sticky;
+  top: 2rem;
+  z-index: 1;
+}
+</style>
+```
+
+## Communicatie en Planning
+Onze effectieve communicatie heeft bijgedragen aan het succes van het project. We spreken elkaar regelmatig via verschillende kanalen, waaronder persoonlijke ontmoetingen op locatie en via digitale communicatiemiddelen zoals WhatsApp. Daarnaast houden we een gezamenlijke planning bij in ons Figma-projectteam, waarin belangrijke datums, planning en notities worden vastgelegd.
+
+#### Impressie Planning Board in Figma Team:
+<img width="700" alt="Schermafbeelding 2024-03-21 om 12 36 39" src="https://github.com/rosahoffer/RQST/assets/112861375/b8182fe6-51e9-4c62-bc50-84f2708f6b17">
+
+<img width="700" alt="Schermafbeelding 2024-03-21 om 12 37 01" src="https://github.com/rosahoffer/RQST/assets/112861375/3004b731-1e16-48f7-a92b-6c8f2c8d0e62">
+
+Wil je een inkijkje hebben in het gehele bestand van onze planning, klik dan [hier](https://www.figma.com/file/sIFEmB8XNvZmT8mIKfuCFK/Planning-RQST?type=whiteboard&node-id=0%3A1&t=AeuqQWyoI4KPpP92-1)
+
+## Resultaten en Impact
+Dankzij onze goede samenwerking en communicatie zijn we erin geslaagd om een indrukwekkende portfolio website te ontwikkelen. Ons werk heeft positieve reacties gekregen van medestudenten en vrienden, die enthousiast waren over het eindresultaat.
+
+_Screenshot Instagram Reacties_
+
+<img width="500" alt="Screenshot Instagram reacties" src="https://github.com/rosahoffer/RQST/assets/112861375/dc07f4cc-4062-485f-bd17-7d8132b92ea8">
