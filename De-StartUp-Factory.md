@@ -32,7 +32,7 @@ In ons team hebben we verschillende vaardigheden en kennisgebieden gecombineerd 
 
 ### WPC (Waarde Propositie Canvas)
 
-We hebben de verwachte waarde die we aan onze klanten willen leveren onderbouwd en gevalideerd door middel van interviews en deskresearch.
+We hebben de verwachte waarde die we aan onze klanten willen leveren onderbouwd en gevalideerd door middel van deskresearch.
 
 ### Businessmodel Canvas
 
