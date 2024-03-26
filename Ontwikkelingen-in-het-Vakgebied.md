@@ -1,6 +1,4 @@
-# Op de hoogte blijven van ontwikkelingen in het vakgebied
-
-### Frontend Ontwikkelingen
+# Frontend Ontwikkelingen
 Om mijn kennis over de nieuwste ontwikkelingen in de frontend wereld actueel te houden, neem ik een aantal stappen. 
 
 ### Nieuwsbrieven
