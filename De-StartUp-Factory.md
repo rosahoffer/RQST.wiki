@@ -22,8 +22,8 @@ We begonnen met het idee om ons te richten op de creatieve branche, maar na gesp
 
 - Armand: Advies over onderzoek naar de branche en het opstellen van een prijsstrategie. Hij benadrukte ook het belang van het bieden van unieke waarden en het overwegen van value-based pricing.
 - Hugo: Aanbevelingen voor juridisch onderzoek en marktonderzoek naar prijsstelling. Hij benadrukte het belang van een duidelijke doelgroep en een goed idee.
-- Mathew: Vragen over de omvang van de markt en de behoefte aan saleservaring. Hij moedigde ons aan om ons te concentreren op het opbouwen van een portfolio en het aanvullen van eventuele kennislacunes in ons team.
-- Marieke: Advies over het belang van het begrijpen van de klant van de klant en het opbouwen van een community rondom tattooshops.
+- Mathew: Vragen over de omvang van de markt en de behoefte aan saleservaring. Hij moedigde ons aan om ons te concentreren op het opbouwen van een portfolio en het aanvullen van eventuele kennis in ons team.
+- Marieke: Advies over het belang van het begrijpen van de klant van onze klant en het opbouwen van een community rondom tattooshops.
 - Thijs en Tobias: Aanmoediging om onderzoek te doen, contact op te nemen met potentiële klanten en ons portfolio uit te breiden.
 
 ### Ondernemers
