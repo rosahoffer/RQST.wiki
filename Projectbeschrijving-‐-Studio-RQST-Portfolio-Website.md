@@ -1,5 +1,3 @@
-# Projectbeschrijving: Studio RQST Portfolio Website
-
 ## Inleiding
 Samen met mijn klasgenoot Joelle heb ik Studio RQST opgericht, een webbureau dat zich richt op design en technische implementatie. Ons eerste project was het ontwikkelen van onze eigen portfolio website. In dit project was ik verantwoordelijk voor het ontwerp van de website, terwijl Joelle zich bezighield met de technische aspecten en de algehele planning.
 
