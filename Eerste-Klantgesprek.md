@@ -67,3 +67,7 @@ Hier is een voorbeeld van hoe de code eruit zou kunnen zien:
 ```
 
 Door deze aanpassingen kunnen de bezoekers van Amy's website haar gemakkelijk via WhatsApp bereiken, wat de interactie en communicatie met haar klanten zal verbeteren.
+
+### Reactie van Amy
+
+Amy was enthousiast over het idee om een WhatsApp-functionaliteit toe te voegen aan haar website. Ze waardeerde het directe contact dat dit haar bezoekers zou bieden en stemde volledig in met de voorgestelde implementatie. Ze was blij dat deze toevoeging haar website interactiever zou maken en de communicatie met haar klanten zou verbeteren.
