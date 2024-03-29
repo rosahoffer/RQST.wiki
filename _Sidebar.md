@@ -30,4 +30,4 @@
 
 - [Ontwikkelingen in het Vakgebied](./Ontwikkelingen-in-het-Vakgebied)
 - [Projectbeschrijving - Studio RQST](./Projectbeschrijving-%E2%80%90-Studio-RQST-Portfolio-Website)
-- [Eerste Klantgesprek](./)
+- [Eerste Klantgesprek](./Eerste-Klantgesprek)
