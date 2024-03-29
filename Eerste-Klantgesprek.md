@@ -5,6 +5,7 @@ Op donderdag 28 maart vond het klantgesprek plaats met Massagepraktijk Amy de Wi
 ### Impressie Mini Huisstijl Handboek
 
 <img width="400" alt="Schermafbeelding 2024-03-29 om 14 09 41" src="https://github.com/rosahoffer/RQST/assets/112861375/94cc37d9-1cac-4754-8dd6-12f7e6974d18">
+<img width="400" alt="Schermafbeelding 2024-03-29 om 14 12 39" src="https://github.com/rosahoffer/RQST/assets/112861375/645075c0-2bf7-477c-b753-3d2d85a930e7">
 <img width="400" alt="Schermafbeelding 2024-03-29 om 14 09 59" src="https://github.com/rosahoffer/RQST/assets/112861375/2124d65f-3372-46d2-8d6c-90f41d756275">
 <img width="400" alt="Schermafbeelding 2024-03-29 om 14 10 07" src="https://github.com/rosahoffer/RQST/assets/112861375/2b7f7725-1c38-4223-8991-adc175e8874b">
 
