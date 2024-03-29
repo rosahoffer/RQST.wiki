@@ -37,3 +37,33 @@ Gelukkig hebben we al ervaring met het oplossen van dergelijke problemen, aangez
 <img width="800" alt="Schermafbeelding 2024-03-29 om 13 58 55" src="https://github.com/rosahoffer/RQST/assets/112861375/d3b8e71f-fb57-4433-a8af-044bd0b0cb90">
 
 Met een duidelijk plan van aanpak en bewezen resultaten aan onze zijde, kijken we ernaar uit om Massagepraktijk Amy de Wit te helpen haar online aanwezigheid te versterken en haar te ondersteunen bij het vergroten van haar zichtbaarheid op het web.
+
+# Toevoegen van een WhatsApp-functionaliteit
+
+Tegen het einde van ons gesprek bespraken we mogelijke verbeteringen voor Amy's website, waarbij ze specifiek vroeg naar functionaliteiten waarmee bezoekers haar kunnen contacteren. Amy stelde voor dat bezoekers haar direct kunnen bereiken via haar telefoonnummer. Dit leek me een uitstekend idee omdat directe communicatie de interactie met bezoekers kan verbeteren. Ik stelde voor om een WhatsApp-button toe te voegen aan haar website, waarmee bezoekers haar kunnen appen. Om deze functionaliteit te realiseren, zou de button onderaan in het zicht moeten blijven, zodat bezoekers deze altijd kunnen gebruiken.
+
+### Zoeken naar implementatiemogelijkheden
+Om dit te realiseren, heb ik onderzocht hoe we een WhatsApp-link konden toevoegen aan haar toekomstige website. Tijdens mijn zoektocht stuitte ik op de officiële WhatsApp-website, waar ik een sectie vond met de titel "How to use click to chat".
+
+**Gebruik van de WhatsApp-link**
+
+Deze sectie bevatte een voorbeeld van een href die ik kon gebruiken in de HTML-code:
+
+```html
+href=https://wa.me/1XXXXXXXXXX
+```
+
+### Toevoegen van toegankelijkheidsopties
+Om ervoor te zorgen dat alle bezoekers van de website toegang hebben tot deze functionaliteit, heb ik een `aria-label` toegevoegd, bijvoorbeeld "Stuur Amy een Whatsapp!", en een `alt`-attribuut voor het WhatsApp-icoon.
+
+**Voorbeeldcode**
+
+Hier is een voorbeeld van hoe de code eruit zou kunnen zien:
+
+```html
+<a aria-label="Stuur Amy een Whatsapp!" href="https://wa.me/1XXXXXXXXXX"> 
+    <img alt="WhatsApp Icoon" src="WhatsAppButtonGreenLarge.svg" />
+</a>
+```
+
+Door deze aanpassingen kunnen de bezoekers van Amy's website haar gemakkelijk via WhatsApp bereiken, wat de interactie en communicatie met haar klanten zal verbeteren.
