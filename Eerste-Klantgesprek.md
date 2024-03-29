@@ -4,10 +4,11 @@ Op donderdag 28 maart vond het klantgesprek plaats met Massagepraktijk Amy de Wi
 
 ### Impressie Mini Huisstijl Handboek
 
-<img width="300" alt="Schermafbeelding 2024-03-29 om 14 09 41" src="https://github.com/rosahoffer/RQST/assets/112861375/94cc37d9-1cac-4754-8dd6-12f7e6974d18">
-<img width="300" alt="Schermafbeelding 2024-03-29 om 14 09 59" src="https://github.com/rosahoffer/RQST/assets/112861375/2124d65f-3372-46d2-8d6c-90f41d756275">
-<img width="300" alt="Schermafbeelding 2024-03-29 om 14 10 07" src="https://github.com/rosahoffer/RQST/assets/112861375/2b7f7725-1c38-4223-8991-adc175e8874b">
+<img width="400" alt="Schermafbeelding 2024-03-29 om 14 09 41" src="https://github.com/rosahoffer/RQST/assets/112861375/94cc37d9-1cac-4754-8dd6-12f7e6974d18">
+<img width="400" alt="Schermafbeelding 2024-03-29 om 14 09 59" src="https://github.com/rosahoffer/RQST/assets/112861375/2124d65f-3372-46d2-8d6c-90f41d756275">
+<img width="400" alt="Schermafbeelding 2024-03-29 om 14 10 07" src="https://github.com/rosahoffer/RQST/assets/112861375/2b7f7725-1c38-4223-8991-adc175e8874b">
 
+***
 
 Tijdens het gesprek bracht Amy de vraag naar voren of wij haar vindbaarheid op Google konden verbeteren. Deze uitdaging pakten we met enthousiasme op, en we zijn vastbesloten haar hierbij te ondersteunen. Om te begrijpen waarom haar website momenteel niet goed presteert, hebben we een inspectie uitgevoerd van haar huidige website. De resultaten waren teleurstellend: Amy's website scoorde laag op alle belangrijke aspecten, met een performance score van 71, toegankelijkheid 86 en SEO slechts 75.
 
